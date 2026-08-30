@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Panchal Multiservices | आडस, बीड</title>
+
+  <meta name="description"
+        content="Panchal Multiservices - ऑनलाइन सेवा, प्रिंटिंग, फोटो, PVC कार्ड, आधार, पॅन कार्ड आणि विविध डिजिटल सेवा.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #111827, #1e3a8a);
+      color: white;
+      padding: 18px 6%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 12px rgba(0,0,0,.2);
+    }
+
+    .nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #fbbf24;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #fbbf24;
+    }
+
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 50px 20px;
+      background:
+        linear-gradient(rgba(15,23,42,.82), rgba(30,58,138,.88)),
+        radial-gradient(circle at top, #2563eb, #111827);
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .hero h1 {
+      font-size: 45px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: #fbbf24;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 23px;
+      margin: 7px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    .call {
+      background: #16a34a;
+      color: white;
+    }
+
+    .whatsapp {
+      background: #25d366;
+      color: white;
+    }
+
+    .services {
+      padding: 65px 6%;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    .title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .title h2 {
+      font-size: 32px;
+      color: #1e3a8a;
+    }
+
+    .title p {
+      color: #666;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px 18px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 5px 18px rgba(0,0,0,.08);
+      transition: .3s;
+      border: 1px solid #e5e7eb;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,.14);
+    }
+
+    .icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      color: #1e3a8a;
+      margin-bottom: 7px;
+    }
+
+    .about {
+      background: #e8eefc;
+      padding: 60px 6%;
+      text-align: center;
+    }
+
+    .about-box {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .contact {
+      padding: 65px 6%;
+      text-align: center;
+    }
+
+    .contact-box {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    }
+
+    .contact-box p {
+      margin: 12px 0;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+    }
+
+    footer span {
+      color: #fbbf24;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        display: none;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">Panchal <span>Multiservices</span></div>
+
+    <nav>
+      <a href="#home">मुख्यपृष्ठ</a>
+      <a href="#services">सेवा</a>
+      <a href="#about">आमच्याबद्दल</a>
+      <a href="#contact">संपर्क</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <h1>Panchal <span>Multiservices</span></h1>
+
+    <p>
+      आपल्या सर्व डिजिटल व ऑनलाइन सेवांसाठी<br>
+      एक विश्वासू ठिकाण
+    </p>
+
+    <a class="btn call" href="tel:9156523389">
+      📞 कॉल करा
+    </a>
+
+    <a class="btn whatsapp"
+       href="https://wa.me/919156523389"
+       target="_blank">
+      💬 WhatsApp
+    </a>
+
+  </div>
+</section>
+
+<section class="services" id="services">
+
+  <div class="title">
+    <h2>आमच्या सेवा</h2>
+    <p>विविध डिजिटल, ऑनलाइन आणि प्रिंटिंग सेवा</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">📸</div>
+      <h3>Passport Photo</h3>
+      <p>पासपोर्ट साईज फोटो व फोटो प्रिंटिंग</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🪪</div>
+      <h3>PVC Card</h3>
+      <p>PVC कार्ड, ID कार्ड व कार्ड प्रिंटिंग</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🖨️</div>
+      <h3>Printing</h3>
+      <p>
